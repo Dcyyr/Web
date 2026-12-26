@@ -1,0 +1,324 @@
+/* ============================================================
+   Register.css — 注册页面样式
+   ============================================================ */
+
+/* ---- 全局重置 ---- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --font-brand: 'Space Grotesk', sans-serif;
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    --color-ink: #0A0A0A;
+    --color-mute: #999;
+    --color-dim: #777;
+    --color-edge: #e0e0e0;
+    --color-danger: #e11d48;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+}
+
+body {
+    font-family: var(--font-brand);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* ============================
+   背景图片 + 叠加层
+   ============================ */
+.register-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-image: url('../res/Img/鸟类/鹤形目/丹顶鹤.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(0.35) saturate(0.7);
+    transform: scale(1.02);
+}
+
+/* ============================
+   左上角品牌标识
+   ============================ */
+.register-brand {
+    position: fixed;
+    top: 2rem;
+    left: 2rem;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: #fff;
+}
+
+.register-brand-icon {
+    font-size: 1.75rem;
+    color: #4ade80;
+}
+
+.register-brand-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #fff;
+}
+
+/* ============================
+   注册卡片（居中）
+   ============================ */
+.register-card {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 440px;
+    margin: 1.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: var(--radius-lg);
+    padding: 2.75rem 2.5rem;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+    animation: cardUp 0.7s var(--ease-smooth) both;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+}
+
+@keyframes cardUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---- 卡片头部 ---- */
+.register-card-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.register-card-welcome {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-mute);
+    margin-bottom: 0.5rem;
+}
+
+.register-card-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--color-ink);
+}
+
+/* ============================
+   表单
+   ============================ */
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.register-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.register-field-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.register-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.register-input-wrap > i {
+    position: absolute;
+    left: 1rem;
+    color: #bbb;
+    font-size: 0.9rem;
+    pointer-events: none;
+    transition: color 0.3s;
+}
+
+.register-input-wrap:focus-within > i {
+    color: var(--color-ink);
+}
+
+.register-input {
+    width: 100%;
+    padding: 0.8125rem 1rem 0.8125rem 2.75rem;
+    border: 1.5px solid var(--color-edge);
+    border-radius: var(--radius-md);
+    font-family: var(--font-brand);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-ink);
+    background: #fafafa;
+    transition: all 0.3s;
+    outline: none;
+}
+
+.register-input:focus {
+    border-color: var(--color-ink);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(10, 10, 10, 0.04);
+}
+
+/* ---- 密码可见切换 ---- */
+.register-password-toggle {
+    position: absolute;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #bbb;
+    font-size: 0.9rem;
+    padding: 0.35rem;
+    transition: color 0.3s;
+}
+
+.register-password-toggle:hover {
+    color: #555;
+}
+
+/* ---- 协议勾选 ---- */
+.register-agreement {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    color: var(--color-dim);
+    cursor: pointer;
+    margin-top: 0.25rem;
+}
+
+.register-agreement input[type="checkbox"] {
+    accent-color: var(--color-ink);
+    width: 1rem;
+    height: 1rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+}
+
+.register-agreement a {
+    color: var(--color-ink);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* ---- 注册按钮 ---- */
+.register-submit {
+    margin-top: 0.5rem;
+    width: 100%;
+    padding: 0.95rem;
+    background: var(--color-ink);
+    color: #fff;
+    font-family: var(--font-brand);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.register-submit:hover {
+    background: #222;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.register-submit:active {
+    transform: scale(0.98);
+}
+
+.register-submit:disabled {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+/* ---- 错误提示 ---- */
+.register-error {
+    font-size: 0.75rem;
+    color: var(--color-danger);
+    min-height: 1rem;
+    margin-top: 0.1rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.register-error.show {
+    opacity: 1;
+}
+
+/* ---- 底部登录引导 ---- */
+.register-footer {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+    color: #888;
+}
+
+.register-footer a {
+    color: var(--color-ink);
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.register-footer a:hover {
+    opacity: 0.7;
+}
+
+/* ============================
+   响应式
+   ============================ */
+@media (max-width: 480px) {
+    .register-card {
+        padding: 2rem 1.5rem;
+        border-radius: 16px;
+        margin: 1rem;
+    }
+    .register-card-title {
+        font-size: 1.5rem;
+    }
+    .register-brand {
+        top: 1.25rem;
+        left: 1.25rem;
+    }
+}

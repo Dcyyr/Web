@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 - WildBridge</title>
+    <link rel="icon" type="image/png" href="../res/Img/icon/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+
+    <!-- 背景图片 -->
+    <div class="login-bg" aria-hidden="true"></div>
+
+    <!-- 左上角：名称 + Logo -->
+    <a href="../Main.html" class="login-brand">
+        <i class="fa-solid fa-shield-halved login-brand-icon"></i>
+        <span class="login-brand-name">WildBridge</span>
+    </a>
+
+    <!-- 登录卡片 -->
+    <div class="login-card">
+        <div class="login-card-header">
+            <p class="login-card-welcome">Welcome back</p>
+            <h1 class="login-card-title">登录账户</h1>
+        </div>
+
+        <form class="login-form" id="loginForm" novalidate>
+            <!-- 邮箱 -->
+            <div class="login-field">
+                <label class="login-field-label" for="email">邮箱地址</label>
+                <div class="login-input-wrap">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input
+                        type="email"
+                        id="email"
+                        class="login-input"
+                        placeholder="your@email.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+                <span class="login-error" id="emailError">请输入有效的邮箱地址</span>
+            </div>
+
+            <!-- 密码 -->
+            <div class="login-field">
+                <label class="login-field-label" for="password">密码</label>
+                <div class="login-input-wrap">
+                    <i class="fa-solid fa-lock"></i>
+                    <input
+                        type="password"
+                        id="password"
+                        class="login-input"
+                        placeholder="••••••••"
+                        autocomplete="current-password"
+                        required
+                    >
+                    <button
+                        type="button"
+                        class="login-password-toggle"
+                        id="togglePassword"
+                        aria-label="切换密码可见"
+                    >
+                        <i class="fa-solid fa-eye"></i>
+                    </button>
+                </div>
+                <span class="login-error" id="passwordError">请输入密码</span>
+            </div>
+
+            <!-- 记住我 + 忘记密码 -->
+            <div class="login-options">
+                <label class="login-remember">
+                    <input type="checkbox" id="remember">
+                    <span>记住我</span>
+                </label>
+                <a href="#" class="login-forgot">忘记密码？</a>
+            </div>
+
+            <!-- 登录按钮 -->
+            <button type="submit" class="login-submit">
+                登 录
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </form>
+
+        <!-- 底部注册 -->
+        <p class="login-footer">
+            还没有账户？<a href="../Register/Register.html">立即注册</a>
+        </p>
+    </div>
+
+    <script src="Login.js"></script>
+</body>
+</html>

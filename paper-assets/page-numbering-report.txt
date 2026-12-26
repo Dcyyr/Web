@@ -1,0 +1,23 @@
+﻿sections = 4
+
+=== per section: footer link state, footer text, PAGE fields ===
+  Section 1: firstPhys=1 LinkToPrevious=False footerText='' fields=
+  Section 2: firstPhys=2 LinkToPrevious=True footerText='' fields=
+  Section 3: firstPhys=5 LinkToPrevious=False footerText='I' fields=[ PAGE  => I]
+  Section 4: firstPhys=6 LinkToPrevious=False footerText='1' fields=[ PAGE  => 1]
+
+=== printed footer text visible on pages 1..8 ===
+  page 1 (section 1): footer='' pageFields=0
+  page 2 (section 1): footer='' pageFields=0
+  page 3 (section 2): footer='' pageFields=0
+  page 4 (section 2): footer='' pageFields=0
+  page 5 (section 2): footer='' pageFields=0
+  page 6 (section 3): footer='I' pageFields=1
+  page 7 (section 4): footer='1' pageFields=1
+  page 8 (section 4): footer='1' pageFields=1
+
+=== what pgNumType does each section carry ===
+  Section 1: see verify script for pgNumType
+  Section 2: see verify script for pgNumType
+  Section 3: see verify script for pgNumType
+  Section 4: see verify script for pgNumType

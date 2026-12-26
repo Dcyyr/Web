@@ -1,0 +1,647 @@
+{
+ "pass": 2,
+ "generatedAt": "2026-10-13T13:09:59.157Z",
+ "note": "cache disabled for every load => comparable cold loads",
+ "runs": [
+  {
+   "viewport": {
+    "name": "mobile-375",
+    "width": 375,
+    "height": 812,
+    "dsf": 2,
+    "mob": true
+   },
+   "metrics": {
+    "dcl": 1484,
+    "load": 3430,
+    "ttfb": 2,
+    "paints": {
+     "first-paint": 1432,
+     "first-contentful-paint": 1432
+    },
+    "gridColumns": "127.5px 127.5px",
+    "gridColumnCount": 2,
+    "cardCount": 58,
+    "firstCardSizes": [
+     {
+      "w": 128,
+      "h": 96
+     },
+     {
+      "w": 128,
+      "h": 96
+     },
+     {
+      "w": 128,
+      "h": 96
+     },
+     {
+      "w": 128,
+      "h": 96
+     },
+     {
+      "w": 128,
+      "h": 96
+     },
+     {
+      "w": 128,
+      "h": 96
+     },
+     {
+      "w": 128,
+      "h": 96
+     },
+     {
+      "w": 128,
+      "h": 96
+     }
+    ],
+    "orderBarHeight": 138,
+    "panelDirection": "column",
+    "imageBasis": "220px",
+    "domNodes": 839,
+    "imgsLazy": 90,
+    "imgsTotal": 92,
+    "revealTotal": 13,
+    "revealVisible": 0,
+    "overflow": false,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "pageHeight": 10391,
+    "navLinksVisible": "none",
+    "heroActionsDir": "column",
+    "newsCols": 1,
+    "ctaCols": 1,
+    "footerCols": 1,
+    "entryCols": 1
+   },
+   "network": {
+    "totalBytes": 36843048,
+    "finished": 24,
+    "byType": {
+     "Document": {
+      "count": 1,
+      "bytes": 24855
+     },
+     "Stylesheet": {
+      "count": 3,
+      "bytes": 56369
+     },
+     "Script": {
+      "count": 2,
+      "bytes": 83071
+     },
+     "Image": {
+      "count": 15,
+      "bytes": 36381317
+     },
+     "Font": {
+      "count": 3,
+      "bytes": 297436
+     }
+    }
+   }
+  },
+  {
+   "viewport": {
+    "name": "tablet-768",
+    "width": 768,
+    "height": 1024,
+    "dsf": 2,
+    "mob": true
+   },
+   "metrics": {
+    "dcl": 1745,
+    "load": 2626,
+    "ttfb": 3,
+    "paints": {
+     "first-paint": 1712,
+     "first-contentful-paint": 1712
+    },
+    "gridColumns": "324px 324px",
+    "gridColumnCount": 2,
+    "cardCount": 58,
+    "firstCardSizes": [
+     {
+      "w": 324,
+      "h": 244
+     },
+     {
+      "w": 324,
+      "h": 244
+     },
+     {
+      "w": 324,
+      "h": 244
+     },
+     {
+      "w": 324,
+      "h": 244
+     },
+     {
+      "w": 324,
+      "h": 244
+     },
+     {
+      "w": 324,
+      "h": 244
+     },
+     {
+      "w": 324,
+      "h": 244
+     },
+     {
+      "w": 324,
+      "h": 244
+     }
+    ],
+    "orderBarHeight": 58,
+    "panelDirection": "column",
+    "imageBasis": "220px",
+    "domNodes": 839,
+    "imgsLazy": 90,
+    "imgsTotal": 92,
+    "revealTotal": 13,
+    "revealVisible": 0,
+    "overflow": false,
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "pageHeight": 13279,
+    "navLinksVisible": "flex",
+    "heroActionsDir": "row",
+    "newsCols": 2,
+    "ctaCols": 3,
+    "footerCols": 4,
+    "entryCols": 2
+   },
+   "network": {
+    "totalBytes": 42672022,
+    "finished": 30,
+    "byType": {
+     "Document": {
+      "count": 1,
+      "bytes": 24855
+     },
+     "Stylesheet": {
+      "count": 3,
+      "bytes": 56006
+     },
+     "Script": {
+      "count": 2,
+      "bytes": 83071
+     },
+     "Image": {
+      "count": 19,
+      "bytes": 42010412
+     },
+     "Font": {
+      "count": 3,
+      "bytes": 296910
+     }
+    }
+   }
+  },
+  {
+   "viewport": {
+    "name": "laptop-1024",
+    "width": 1024,
+    "height": 768,
+    "dsf": 1,
+    "mob": false
+   },
+   "metrics": {
+    "dcl": 517,
+    "load": 1343,
+    "ttfb": 2,
+    "paints": {
+     "first-paint": 488,
+     "first-contentful-paint": 488
+    },
+    "gridColumns": "214px 214px 214px 214px",
+    "gridColumnCount": 4,
+    "cardCount": 58,
+    "firstCardSizes": [
+     {
+      "w": 214,
+      "h": 161
+     },
+     {
+      "w": 214,
+      "h": 161
+     },
+     {
+      "w": 214,
+      "h": 161
+     },
+     {
+      "w": 214,
+      "h": 161
+     },
+     {
+      "w": 214,
+      "h": 161
+     },
+     {
+      "w": 214,
+      "h": 161
+     },
+     {
+      "w": 214,
+      "h": 161
+     },
+     {
+      "w": 214,
+      "h": 161
+     }
+    ],
+    "orderBarHeight": 58,
+    "panelDirection": "row",
+    "imageBasis": "50%",
+    "domNodes": 839,
+    "imgsLazy": 90,
+    "imgsTotal": 92,
+    "revealTotal": 13,
+    "revealVisible": 0,
+    "overflow": false,
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "pageHeight": 7837,
+    "navLinksVisible": "flex",
+    "heroActionsDir": "row",
+    "newsCols": 2,
+    "ctaCols": 3,
+    "footerCols": 4,
+    "entryCols": 2
+   },
+   "network": {
+    "totalBytes": 45895932,
+    "finished": 29,
+    "byType": {
+     "Document": {
+      "count": 1,
+      "bytes": 24855
+     },
+     "Stylesheet": {
+      "count": 3,
+      "bytes": 55976
+     },
+     "Script": {
+      "count": 2,
+      "bytes": 83071
+     },
+     "Image": {
+      "count": 20,
+      "bytes": 45435136
+     },
+     "Font": {
+      "count": 3,
+      "bytes": 296894
+     }
+    }
+   }
+  },
+  {
+   "viewport": {
+    "name": "desktop-1440",
+    "width": 1440,
+    "height": 900,
+    "dsf": 1,
+    "mob": false
+   },
+   "metrics": {
+    "dcl": 279,
+    "load": 655,
+    "ttfb": 5,
+    "paints": {
+     "first-paint": 272,
+     "first-contentful-paint": 272
+    },
+    "gridColumns": "258px 258px 258px 258px",
+    "gridColumnCount": 4,
+    "cardCount": 58,
+    "firstCardSizes": [
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     }
+    ],
+    "orderBarHeight": 58,
+    "panelDirection": "row",
+    "imageBasis": "50%",
+    "domNodes": 839,
+    "imgsLazy": 90,
+    "imgsTotal": 92,
+    "revealTotal": 13,
+    "revealVisible": 0,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "pageHeight": 8490,
+    "navLinksVisible": "flex",
+    "heroActionsDir": "row",
+    "newsCols": 2,
+    "ctaCols": 3,
+    "footerCols": 4,
+    "entryCols": 2
+   },
+   "network": {
+    "totalBytes": 117612409,
+    "finished": 35,
+    "byType": {
+     "Image": {
+      "count": 26,
+      "bytes": 117151613
+     },
+     "Document": {
+      "count": 1,
+      "bytes": 24855
+     },
+     "Stylesheet": {
+      "count": 3,
+      "bytes": 55974
+     },
+     "Script": {
+      "count": 2,
+      "bytes": 83071
+     },
+     "Font": {
+      "count": 3,
+      "bytes": 296896
+     }
+    }
+   }
+  },
+  {
+   "viewport": {
+    "name": "desktop-1920",
+    "width": 1920,
+    "height": 1080,
+    "dsf": 1,
+    "mob": false
+   },
+   "metrics": {
+    "dcl": 249,
+    "load": 1499,
+    "ttfb": 2,
+    "paints": {
+     "first-paint": 264,
+     "first-contentful-paint": 264
+    },
+    "gridColumns": "258px 258px 258px 258px",
+    "gridColumnCount": 4,
+    "cardCount": 58,
+    "firstCardSizes": [
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     },
+     {
+      "w": 258,
+      "h": 194
+     }
+    ],
+    "orderBarHeight": 58,
+    "panelDirection": "row",
+    "imageBasis": "50%",
+    "domNodes": 839,
+    "imgsLazy": 90,
+    "imgsTotal": 92,
+    "revealTotal": 13,
+    "revealVisible": 0,
+    "overflow": false,
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "pageHeight": 8670,
+    "navLinksVisible": "flex",
+    "heroActionsDir": "row",
+    "newsCols": 2,
+    "ctaCols": 3,
+    "footerCols": 4,
+    "entryCols": 2
+   },
+   "network": {
+    "totalBytes": 117669634,
+    "finished": 35,
+    "byType": {
+     "Document": {
+      "count": 4,
+      "bytes": 59404
+     },
+     "Stylesheet": {
+      "count": 12,
+      "bytes": 166570
+     },
+     "Script": {
+      "count": 6,
+      "bytes": 173741
+     },
+     "Image": {
+      "count": 102,
+      "bytes": 244101156
+     },
+     "Font": {
+      "count": 10,
+      "bytes": 952934
+     },
+     "Other": {
+      "count": 2,
+      "bytes": 317280
+     }
+    }
+   }
+  }
+ ],
+ "chrome": "Chrome/154.0.8037.99",
+ "registerValidation": {
+  "空表单提交": [
+   "用户名至少 2 个字符",
+   "请输入有效的邮箱地址",
+   "请输入密码",
+   "请再次输入密码",
+   "请先同意服务条款"
+  ],
+  "用户名1字符": [
+   "用户名至少 2 个字符"
+  ],
+  "邮箱无@": [
+   "请输入有效的邮箱地址"
+  ],
+  "密码5位": [
+   "密码至少 6 位"
+  ],
+  "两次不一致": [
+   "两次密码不一致"
+  ],
+  "未勾选协议": [
+   "请先同意服务条款"
+  ],
+  "实时清除后残留错误": [
+   "请先同意服务条款"
+  ],
+  "密码可见切换": "text",
+  "切换回password": "password",
+  "提交后按钮disabled": true,
+  "提交后按钮文本": "注册中..."
+ },
+ "loginValidation": {
+  "fields": [
+   {
+    "id": "email",
+    "type": "email",
+    "required": true
+   },
+   {
+    "id": "password",
+    "type": "password",
+    "required": true
+   },
+   {
+    "id": "remember",
+    "type": "checkbox",
+    "required": false
+   }
+  ],
+  "errorElements": [
+   "emailError",
+   "passwordError"
+  ],
+  "submitSelectorFound": true,
+  "空登录提交": [
+   "请输入有效的邮箱地址",
+   "请输入密码"
+  ]
+ },
+ "reveal": {
+  "total": 13,
+  "beforeScroll": 0,
+  "details": [
+   {
+    "cls": "section-header reveal",
+    "top": 1076,
+    "opacity": "0"
+   },
+   {
+    "cls": "entry-grid reveal",
+    "top": 1230,
+    "opacity": "0"
+   },
+   {
+    "cls": "section-header reveal",
+    "top": 1979,
+    "opacity": "0"
+   },
+   {
+    "cls": "news-card reveal",
+    "top": 2133,
+    "opacity": "0"
+   },
+   {
+    "cls": "news-card reveal",
+    "top": 2133,
+    "opacity": "0"
+   },
+   {
+    "cls": "news-card reveal",
+    "top": 2537,
+    "opacity": "0"
+   },
+   {
+    "cls": "news-card reveal",
+    "top": 2537,
+    "opacity": "0"
+   },
+   {
+    "cls": "section-header reveal",
+    "top": 3205,
+    "opacity": "0"
+   },
+   {
+    "cls": "wildlife-filter-bar reveal",
+    "top": 3359,
+    "opacity": "0"
+   },
+   {
+    "cls": "wildlife-order-bar reveal",
+    "top": 3440,
+    "opacity": "0"
+   },
+   {
+    "cls": "wildlife-grid reveal",
+    "top": 3530,
+    "opacity": "0"
+   },
+   {
+    "cls": "cta-content reveal",
+    "top": 7064,
+    "opacity": "0"
+   },
+   {
+    "cls": "about-birds-layout reveal",
+    "top": 7684,
+    "opacity": "0"
+   }
+  ],
+  "afterScrollingAll": 13,
+  "observerSupported": true
+ },
+ "brokenImage": {
+  "cardOnerrorAttr": "this.src='Img/1.jpg'",
+  "missingImageState": {
+   "complete": true,
+   "naturalWidth": 0
+  },
+  "fallbackPathExists_check": "see server log"
+ }
+}

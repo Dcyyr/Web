@@ -1,0 +1,329 @@
+/* ============================================================
+   Login.css — 登录页面样式
+   ============================================================ */
+
+/* ---- 全局重置 ---- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --font-brand: 'Space Grotesk', sans-serif;
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    --color-ink: #0A0A0A;
+    --color-mute: #999;
+    --color-dim: #777;
+    --color-edge: #e0e0e0;
+    --color-danger: #e11d48;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+}
+
+body {
+    font-family: var(--font-brand);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ============================
+   背景图片 + 叠加层
+   ============================ */
+.login-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-image: url('../res/Img/兽类/奇蹄目/普氏野马.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(0.35) saturate(0.7);
+    transform: scale(1.02);
+}
+
+/* ============================
+   左上角品牌标识
+   ============================ */
+.login-brand {
+    position: fixed;
+    top: 2rem;
+    left: 2rem;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: #fff;
+}
+
+.login-brand-icon {
+    font-size: 1.75rem;
+    color: #4ade80;
+}
+
+.login-brand-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #fff;
+}
+
+/* ============================
+   登录卡片（居中）
+   ============================ */
+.login-card {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 1.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: var(--radius-lg);
+    padding: 3rem 2.5rem;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+    animation: cardUp 0.7s var(--ease-smooth) both;
+}
+
+@keyframes cardUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---- 卡片头部 ---- */
+.login-card-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+}
+
+.login-card-welcome {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-mute);
+    margin-bottom: 0.625rem;
+}
+
+.login-card-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--color-ink);
+}
+
+/* ============================
+   表单
+   ============================ */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.login-field-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.login-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.login-input-wrap > i {
+    position: absolute;
+    left: 1rem;
+    color: #bbb;
+    font-size: 0.9rem;
+    pointer-events: none;
+    transition: color 0.3s;
+}
+
+.login-input-wrap:focus-within > i {
+    color: var(--color-ink);
+}
+
+.login-input {
+    width: 100%;
+    padding: 0.875rem 1rem 0.875rem 2.75rem;
+    border: 1.5px solid var(--color-edge);
+    border-radius: var(--radius-md);
+    font-family: var(--font-brand);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-ink);
+    background: #fafafa;
+    transition: all 0.3s;
+    outline: none;
+}
+
+.login-input:focus {
+    border-color: var(--color-ink);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(10, 10, 10, 0.04);
+}
+
+/* ---- 密码可见切换 ---- */
+.login-password-toggle {
+    position: absolute;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #bbb;
+    font-size: 0.9rem;
+    padding: 0.35rem;
+    transition: color 0.3s;
+}
+
+.login-password-toggle:hover {
+    color: #555;
+}
+
+/* ---- 额外选项行 ---- */
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8125rem;
+    margin-top: 0.25rem;
+}
+
+.login-remember {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-dim);
+    cursor: pointer;
+}
+
+.login-remember input[type="checkbox"] {
+    accent-color: var(--color-ink);
+    width: 1rem;
+    height: 1rem;
+    cursor: pointer;
+}
+
+.login-forgot {
+    color: #555;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.login-forgot:hover {
+    color: var(--color-ink);
+}
+
+/* ---- 登录按钮 ---- */
+.login-submit {
+    margin-top: 0.75rem;
+    width: 100%;
+    padding: 0.95rem;
+    background: var(--color-ink);
+    color: #fff;
+    font-family: var(--font-brand);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.login-submit:hover {
+    background: #222;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.login-submit:active {
+    transform: scale(0.98);
+}
+
+.login-submit:disabled {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+/* ---- 错误提示 ---- */
+.login-error {
+    font-size: 0.75rem;
+    color: var(--color-danger);
+    min-height: 1rem;
+    margin-top: 0.15rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.login-error.show {
+    opacity: 1;
+}
+
+/* ---- 底部注册引导 ---- */
+.login-footer {
+    text-align: center;
+    margin-top: 1.75rem;
+    font-size: 0.875rem;
+    color: #888;
+}
+
+.login-footer a {
+    color: var(--color-ink);
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.login-footer a:hover {
+    opacity: 0.7;
+}
+
+/* ============================
+   响应式
+   ============================ */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 2.25rem 1.5rem;
+        border-radius: 16px;
+        margin: 0 1rem;
+    }
+    .login-card-title {
+        font-size: 1.5rem;
+    }
+    .login-brand {
+        top: 1.25rem;
+        left: 1.25rem;
+    }
+}

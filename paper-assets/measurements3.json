@@ -1,0 +1,318 @@
+{
+ "note": "web-optimized verification",
+ "chrome": "Chrome/154.0.8037.99",
+ "runs": [
+  {
+   "viewport": {
+    "name": "mobile-375",
+    "width": 375,
+    "height": 812,
+    "dsf": 2,
+    "mob": true
+   },
+   "metrics": {
+    "gridColumns": "127.5px 127.5px",
+    "gridColumnCount": 2,
+    "cardCount": 58,
+    "firstCardWidth": 128,
+    "firstCardHeight": 96,
+    "orderBarHeight": 135,
+    "orderTagCount": 8,
+    "overflow": false,
+    "pageHeight": 10409,
+    "imgsLazy": 58,
+    "heroStats": [
+     "7大类群",
+     "158种重点保护野生动物",
+     "31个目"
+    ],
+    "heroMarqueeLazy": 0
+   }
+  },
+  {
+   "viewport": {
+    "name": "tablet-768",
+    "width": 768,
+    "height": 1024,
+    "dsf": 2,
+    "mob": true
+   },
+   "metrics": {
+    "gridColumns": "324px 324px",
+    "gridColumnCount": 2,
+    "cardCount": 58,
+    "firstCardWidth": 324,
+    "firstCardHeight": 244,
+    "orderBarHeight": 57,
+    "orderTagCount": 8,
+    "overflow": false,
+    "pageHeight": 13253,
+    "imgsLazy": 58,
+    "heroStats": [
+     "7大类群",
+     "158种重点保护野生动物",
+     "31个目"
+    ],
+    "heroMarqueeLazy": 0
+   }
+  },
+  {
+   "viewport": {
+    "name": "laptop-1024",
+    "width": 1024,
+    "height": 768,
+    "dsf": 1,
+    "mob": false
+   },
+   "metrics": {
+    "gridColumns": "293.328px 293.328px 293.344px",
+    "gridColumnCount": 3,
+    "cardCount": 58,
+    "firstCardWidth": 293,
+    "firstCardHeight": 221,
+    "orderBarHeight": 57,
+    "orderTagCount": 8,
+    "overflow": false,
+    "pageHeight": 9951,
+    "imgsLazy": 58,
+    "heroStats": [
+     "7大类群",
+     "158种重点保护野生动物",
+     "31个目"
+    ],
+    "heroMarqueeLazy": 0
+   }
+  },
+  {
+   "viewport": {
+    "name": "laptop-1280",
+    "width": 1280,
+    "height": 800,
+    "dsf": 1,
+    "mob": false
+   },
+   "metrics": {
+    "gridColumns": "258px 258px 258px 258px",
+    "gridColumnCount": 4,
+    "cardCount": 58,
+    "firstCardWidth": 258,
+    "firstCardHeight": 194,
+    "orderBarHeight": 57,
+    "orderTagCount": 8,
+    "overflow": false,
+    "pageHeight": 8388,
+    "imgsLazy": 58,
+    "heroStats": [
+     "7大类群",
+     "158种重点保护野生动物",
+     "31个目"
+    ],
+    "heroMarqueeLazy": 0
+   }
+  },
+  {
+   "viewport": {
+    "name": "desktop-1920",
+    "width": 1920,
+    "height": 1080,
+    "dsf": 1,
+    "mob": false
+   },
+   "metrics": {
+    "gridColumns": "258px 258px 258px 258px",
+    "gridColumnCount": 4,
+    "cardCount": 58,
+    "firstCardWidth": 258,
+    "firstCardHeight": 194,
+    "orderBarHeight": 57,
+    "orderTagCount": 8,
+    "overflow": false,
+    "pageHeight": 8669,
+    "imgsLazy": 58,
+    "heroStats": [
+     "7大类群",
+     "158种重点保护野生动物",
+     "31个目"
+    ],
+    "heroMarqueeLazy": 0
+   }
+  }
+ ],
+ "functional": {
+  "initialCards": 58,
+  "initialActive": "mammals",
+  "mammals": {
+   "cards": 58,
+   "tags": [
+    "全部",
+    "灵长目",
+    "食肉目",
+    "偶蹄目",
+    "奇蹄目",
+    "鲸目",
+    "啮齿目",
+    "鳞甲目"
+   ]
+  },
+  "birds": {
+   "cards": 55,
+   "tags": [
+    "全部",
+    "鹳形目",
+    "鹤形目",
+    "隼形目",
+    "鸡形目",
+    "雁形目",
+    "鸮形目",
+    "佛法僧目",
+    "鹈形目"
+   ]
+  },
+  "reptiles": {
+   "cards": 8,
+   "tags": [
+    "全部",
+    "鳄目",
+    "龟鳖目"
+   ]
+  },
+  "amphibians": {
+   "cards": 12,
+   "tags": [
+    "全部",
+    "有尾目",
+    "无尾目",
+    "无足目"
+   ]
+  },
+  "fish": {
+   "cards": 14,
+   "tags": [
+    "全部",
+    "鲟形目",
+    "鲤形目",
+    "鳗鲡目",
+    "鲑形目",
+    "鲈形目",
+    "鲇形目"
+   ]
+  },
+  "insects": {
+   "cards": 9,
+   "tags": [
+    "全部",
+    "鳞翅目",
+    "鞘翅目",
+    "蜻蜓目"
+   ]
+  },
+  "otherInvertebrates": {
+   "cards": 2,
+   "tags": [
+    "全部",
+    "十足目",
+    "蜘蛛目"
+   ]
+  },
+  "cranes": {
+   "cards": 8,
+   "active": "鹤形目"
+  },
+  "modal": {
+   "open": true,
+   "title": "丹顶鹤 /  / Grus japonensis"
+  },
+  "closed": true,
+  "fallback": {
+   "applied": "res/Img/1.jpg",
+   "naturalWidth": 4869,
+   "broken": false,
+   "srcBefore": "res/Img/鸟类/鹤形目/丹顶鹤.jpg"
+  },
+  "navScrolled": true
+ },
+ "registerErrors": {
+  "emptySubmit": [
+   "用户名至少 2 个字符",
+   "请输入有效的邮箱地址",
+   "请输入密码",
+   "请再次输入密码",
+   "请先同意服务条款"
+  ]
+ },
+ "missingImageFallback": null,
+ "animationDurations": [
+  {
+   "sel": ".wildlife-filter-tag",
+   "transitionProperty": "all",
+   "transitionDuration": "0.3s",
+   "animationName": "none",
+   "animationDuration": "0s"
+  },
+  {
+   "sel": ".wildlife-order-tag",
+   "transitionProperty": "all",
+   "transitionDuration": "0.3s",
+   "animationName": "none",
+   "animationDuration": "0s"
+  },
+  {
+   "sel": ".wildlife-card",
+   "transitionProperty": "transform, box-shadow",
+   "transitionDuration": "0.35s, 0.35s",
+   "animationName": "cardIn",
+   "animationDuration": "0.5s"
+  },
+  {
+   "sel": ".detail-panel-close",
+   "transitionProperty": "all",
+   "transitionDuration": "0.3s",
+   "animationName": "none",
+   "animationDuration": "0s"
+  },
+  {
+   "sel": ".reveal",
+   "transitionProperty": "opacity, transform",
+   "transitionDuration": "0.7s, 0.7s",
+   "animationName": "none",
+   "animationDuration": "0s"
+  },
+  {
+   "sel": ".marquee-track--left",
+   "transitionProperty": "all",
+   "transitionDuration": "0s",
+   "animationName": "marqueeSlideLeft",
+   "animationDuration": "40s"
+  },
+  {
+   "sel": ".news-card-img",
+   "transitionProperty": "transform",
+   "transitionDuration": "0.55s",
+   "animationName": "none",
+   "animationDuration": "0s"
+  },
+  {
+   "sel": ".detail-overlay",
+   "transitionProperty": "opacity",
+   "transitionDuration": "0.35s",
+   "animationName": "none",
+   "animationDuration": "0s"
+  },
+  {
+   "sel": ".detail-panel",
+   "transitionProperty": "transform",
+   "transitionDuration": "0.4s",
+   "animationName": "none",
+   "animationDuration": "0s"
+  }
+ ],
+ "consoleErrors": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ]
+}

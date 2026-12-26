@@ -1,0 +1,35 @@
+=== 注释（脚注）核验：官方（7）注释 + 6.注释 ===
+  1) 是否存在脚注部件 word/footnotes.xml: True
+  2) 脚注条数: 4
+  3) 正文中的脚注引用标记数: 4（应等于脚注条数）
+
+  4) 脚注正文样式（footnote text）：字号=9.0 中文字体=宋体
+     逐条检查（小五号=9pt、宋体、结尾标明页码）:
+     FN1 字数=94 有效字号=[9.0] 中文字体=['宋体'] 结尾标页码=True
+         原生优先（Native-first）指不引入第三方前端框架、直接使用浏览器原生 API 与标准完成开发的路线；其与框架方案在组件复用与工程化配套上的取
+     FN2 字数=95 有效字号=[9.0] 中文字体=['宋体'] 结尾标页码=True
+         BEM 指 Block（块）—Element（元素）—Modifier（修饰符）的三段式类名组织方法，用于降低样式层级耦合；本项目采用类 BEM 写法
+     FN3 字数=87 有效字号=[9.0] 中文字体=['宋体'] 结尾标页码=True
+         passive 为事件监听选项，声明该处理器不会调用 preventDefault()，浏览器可在合成线程直接处理滚动而无需等待主线程；参见文献[13
+     FN4 字数=94 有效字号=[9.0] 中文字体=['宋体'] 结尾标页码=True
+         设计令牌（Design Token）指把颜色、圆角、阴影、间距等基础视觉参数抽象为具名变量并集中管理的做法，本项目以 CSS 自定义属性实现；相关论述
+
+  5) 序号格式与编号规则（按节）:
+     节 1: numFmt=decimalEnclosedCircle  numRestart=eachPage
+     节 2: numFmt=decimalEnclosedCircle  numRestart=eachPage
+     节 3: numFmt=decimalEnclosedCircle  numRestart=eachPage
+     节 4: numFmt=decimalEnclosedCircle  numRestart=eachPage
+
+  6) 脚注引用样式（footnote reference, id=affa）上标: True
+
+  7) 位置：由 Word 脚注机制置于**该页下方**（非文末尾注）；footnotes.xml 存在即为页下脚注。
+
+======================================================================
+PASS (4)
+  [OK] 全部 4 条脚注为小五号（9pt）宋体，且结尾标明引用页码
+  [OK] 序号格式为 ①②③（decimalEnclosedCircle）
+  [OK] 每页单独编号（numRestart=eachPage）
+  [OK] 脚注序号为上标（superscript）
+
+ISSUES (0)
+======================================================================

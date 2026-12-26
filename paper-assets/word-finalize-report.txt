@@ -1,0 +1,172 @@
+﻿FILE=基于Web前端技术的野生动物保护信息平台的设计与实现(修订版).docx  8069.8 KB
+TOC_PLACEHOLDER_NOT_FOUND
+PAGES=53 PARAGRAPHS=1345 SECTIONS=3 TABLES=17 IMAGES=18
+
+=== TOC (as rendered by Word) ===
+  [TOC 1] 摘  要 I
+  [TOC 1] 一、绪论 1
+  [TOC 2] （一）项目背景与开发意义 1
+  [TOC 2] （二）国内外研究现状 1
+  [TOC 2] （三）论文主要工作与组织结构 2
+  [TOC 1] 二、系统需求分析 3
+  [TOC 2] （一）可行性分析 3
+  [TOC 3] 1. 技术可行性分析 3
+  [TOC 3] 2. 经济可行性分析 3
+  [TOC 3] 3. 操作可行性分析 4
+  [TOC 2] （二）功能需求分析 4
+  [TOC 3] 1. 系统总体功能模块说明 4
+  [TOC 3] 2. 野生动物名录展示子系统模块说明 4
+  [TOC 3] 3. 用户注册与登录子系统模块说明 7
+  [TOC 3] 4. 热点资讯展示子系统模块说明 8
+  [TOC 2] （三）数据流分析 8
+  [TOC 3] 1. 动物数据加载流程 8
+  [TOC 3] 2. 分类筛选处理流程 9
+  [TOC 2] （四）非功能需求及验证方式 11
+  [TOC 3] 1. 性能需求 11
+  [TOC 3] 2. 安全需求 11
+  [TOC 3] 3. 可靠性需求 11
+  [TOC 3] 4. 用户体验需求 12
+  [TOC 1] 三、系统设计 12
+  [TOC 2] （一）系统架构设计 12
+  [TOC 2] （二）模块结构 13
+  [TOC 2] （三）数据模型设计 15
+  [TOC 3] 1. 数据整体结构设计 15
+  [TOC 3] 2. 数据模型标识符与函数命名规范的修正 16
+  [TOC 3] 3. 核心数据实体设计 17
+  [TOC 3] 4. 数据规模与检索复杂度分析 18
+  [TOC 1] 四、系统实现 18
+  [TOC 2] （一）首页Hero模块实现 18
+  [TOC 3] 1. Hero首屏页面 18
+  [TOC 3] 2. 核心代码实现 19
+  [TOC 2] （二）野生动物名录模块实现 20
+  [TOC 3] 1. 名录展示页面 20
+  [TOC 3] 2. 核心代码实现 21
+  [TOC 2] （三）动物详情弹窗模块实现 23
+  [TOC 3] 1. 详情弹窗页面 23
+  [TOC 3] 2. 核心代码实现 24
+  [TOC 2] （四）用户注册与登录模块实现 25
+  [TOC 3] 1. 注册页面实现 25
+  [TOC 3] 2. 登录页面实现 26
+  [TOC 3] 3. 核心代码实现 26
+  [TOC 2] （五）CSS样式系统实现 28
+  [TOC 3] 1. 设计令牌管理 28
+  [TOC 3] 2. 响应式布局实现 29
+  [TOC 2] （六）实现总结 29
+  [TOC 1] 五、系统测试与优化 30
+  [TOC 2] （一）测试目的 30
+  [TOC 2] （二）测试环境与方法 31
+  [TOC 2] （三）功能测试用例与结果 31
+  [TOC 3] 1. 动物名录与筛选功能测试 31
+  [TOC 3] 2. 动物详情弹窗功能测试 32
+  [TOC 3] 3. 用户注册与登录表单验证测试 33
+  [TOC 3] 4. 其他交互功能测试 34
+  [TOC 2] （四）响应式适配测试 35
+  [TOC 2] （五）性能测试 37
+  [TOC 3] 1. 加载性能实测 37
+  [TOC 3] 2. 动画与滚动性能实测 38
+  [TOC 2] （六）测试发现的问题与优化措施 39
+  [TOC 2] （七）非功能需求达成情况对照 41
+  [TOC 2] （八）测试总结 42
+  [TOC 1] 六、总结与展望 43
+  [TOC 2] （一）研究工作总结 43
+  [TOC 2] （二）主要创新点 44
+  [TOC 2] （三）存在不足与未来展望 45
+  [TOC 1] 参考文献 46
+
+=== HEADING DISPLAY PAGE NUMBERS ===
+  sectionFirstPhysPage=1:1, 2:2, 3:7
+  Heading 1 | phys=3 sec=2 printed=2 | 摘  要
+  Heading 1 | phys=8 sec=3 printed=2 | 一、绪论
+  Heading 2 | phys=8 sec=3 printed=2 | （一）项目背景与开发意义
+  Heading 2 | phys=8 sec=3 printed=2 | （二）国内外研究现状
+  Heading 2 | phys=9 sec=3 printed=3 | （三）论文主要工作与组织结构
+  Heading 1 | phys=10 sec=3 printed=4 | 二、系统需求分析
+  Heading 2 | phys=10 sec=3 printed=4 | （一）可行性分析
+  Heading 3 | phys=10 sec=3 printed=4 | 1. 技术可行性分析
+  Heading 3 | phys=10 sec=3 printed=4 | 2. 经济可行性分析
+  Heading 3 | phys=11 sec=3 printed=5 | 3. 操作可行性分析
+  Heading 2 | phys=11 sec=3 printed=5 | （二）功能需求分析
+  Heading 3 | phys=11 sec=3 printed=5 | 1. 系统总体功能模块说明
+  Heading 3 | phys=11 sec=3 printed=5 | 2. 野生动物名录展示子系统模块说明
+  Heading 3 | phys=14 sec=3 printed=8 | 3. 用户注册与登录子系统模块说明
+  Heading 3 | phys=15 sec=3 printed=9 | 4. 热点资讯展示子系统模块说明
+  Heading 2 | phys=15 sec=3 printed=9 | （三）数据流分析
+  Heading 3 | phys=15 sec=3 printed=9 | 1. 动物数据加载流程
+  Heading 3 | phys=16 sec=3 printed=10 | 2. 分类筛选处理流程
+  Heading 2 | phys=18 sec=3 printed=12 | （四）非功能需求及验证方式
+  Heading 3 | phys=18 sec=3 printed=12 | 1. 性能需求
+  Heading 3 | phys=18 sec=3 printed=12 | 2. 安全需求
+  Heading 3 | phys=18 sec=3 printed=12 | 3. 可靠性需求
+  Heading 3 | phys=19 sec=3 printed=13 | 4. 用户体验需求
+  Heading 1 | phys=19 sec=3 printed=13 | 三、系统设计
+  Heading 2 | phys=19 sec=3 printed=13 | （一）系统架构设计
+  Heading 2 | phys=20 sec=3 printed=14 | （二）模块结构
+  Heading 2 | phys=22 sec=3 printed=16 | （三）数据模型设计
+  Heading 3 | phys=22 sec=3 printed=16 | 1. 数据整体结构设计
+  Heading 3 | phys=23 sec=3 printed=17 | 2. 数据模型标识符与函数命名规范的修正
+  Heading 3 | phys=24 sec=3 printed=18 | 3. 核心数据实体设计
+  Heading 3 | phys=25 sec=3 printed=19 | 4. 数据规模与检索复杂度分析
+  Heading 1 | phys=25 sec=3 printed=19 | 四、系统实现
+  Heading 2 | phys=25 sec=3 printed=19 | （一）首页Hero模块实现
+  Heading 3 | phys=25 sec=3 printed=19 | 1. Hero首屏页面
+  Heading 3 | phys=26 sec=3 printed=20 | 2. 核心代码实现
+  Heading 2 | phys=27 sec=3 printed=21 | （二）野生动物名录模块实现
+  Heading 3 | phys=27 sec=3 printed=21 | 1. 名录展示页面
+  Heading 3 | phys=28 sec=3 printed=22 | 2. 核心代码实现
+  Heading 2 | phys=30 sec=3 printed=24 | （三）动物详情弹窗模块实现
+  Heading 3 | phys=30 sec=3 printed=24 | 1. 详情弹窗页面
+  Heading 3 | phys=31 sec=3 printed=25 | 2. 核心代码实现
+  Heading 2 | phys=32 sec=3 printed=26 | （四）用户注册与登录模块实现
+  Heading 3 | phys=32 sec=3 printed=26 | 1. 注册页面实现
+  Heading 3 | phys=33 sec=3 printed=27 | 2. 登录页面实现
+  Heading 3 | phys=33 sec=3 printed=27 | 3. 核心代码实现
+  Heading 2 | phys=35 sec=3 printed=29 | （五）CSS样式系统实现
+  Heading 3 | phys=35 sec=3 printed=29 | 1. 设计令牌管理
+  Heading 3 | phys=36 sec=3 printed=30 | 2. 响应式布局实现
+  Heading 2 | phys=36 sec=3 printed=30 | （六）实现总结
+  Heading 1 | phys=37 sec=3 printed=31 | 五、系统测试与优化
+  Heading 2 | phys=37 sec=3 printed=31 | （一）测试目的
+  Heading 2 | phys=38 sec=3 printed=32 | （二）测试环境与方法
+  Heading 2 | phys=38 sec=3 printed=32 | （三）功能测试用例与结果
+  Heading 3 | phys=38 sec=3 printed=32 | 1. 动物名录与筛选功能测试
+  Heading 3 | phys=39 sec=3 printed=33 | 2. 动物详情弹窗功能测试
+  Heading 3 | phys=40 sec=3 printed=34 | 3. 用户注册与登录表单验证测试
+  Heading 3 | phys=41 sec=3 printed=35 | 4. 其他交互功能测试
+  Heading 2 | phys=42 sec=3 printed=36 | （四）响应式适配测试
+  Heading 2 | phys=44 sec=3 printed=38 | （五）性能测试
+  Heading 3 | phys=44 sec=3 printed=38 | 1. 加载性能实测
+  Heading 3 | phys=45 sec=3 printed=39 | 2. 动画与滚动性能实测
+  Heading 2 | phys=46 sec=3 printed=40 | （六）测试发现的问题与优化措施
+  Heading 2 | phys=48 sec=3 printed=42 | （七）非功能需求达成情况对照
+  Heading 2 | phys=49 sec=3 printed=43 | （八）测试总结
+  Heading 1 | phys=50 sec=3 printed=44 | 六、总结与展望
+  Heading 2 | phys=50 sec=3 printed=44 | （一）研究工作总结
+  Heading 2 | phys=51 sec=3 printed=45 | （二）主要创新点
+  Heading 2 | phys=52 sec=3 printed=46 | （三）存在不足与未来展望
+  Heading 1 | phys=53 sec=3 printed=47 | 参考文献
+HEADING_COUNT=69
+
+=== SECTIONS / FOOTERS ===
+  Section 1: firstPagePhys=1 footer='' fields=
+  Section 2: firstPagePhys=2 footer='I' fields=[ PAGE  => I]
+  Section 3: firstPagePhys=7 footer='1' fields=[ PAGE  => 1]
+
+=== FORMAT SPOT CHECK ===
+  [StatementHead] size=14 bold=0 lineSpacing=18 align=1 :: 学位论文原创性声明
+  [StatementHead] size=14 bold=0 lineSpacing=18 align=1 :: 学位论文版权使用授权声明
+  [TOC 1] size=12 bold=0 lineSpacing=18 align=0 :: 摘  要I
+  [TOC 1] size=12 bold=0 lineSpacing=18 align=0 :: 一、绪论1
+  [TOC 2] size=12 bold=0 lineSpacing=18 align=0 :: （一）项目背景与开发意义1
+  [TOC 2] size=12 bold=0 lineSpacing=18 align=0 :: （二）国内外研究现状1
+  [TOC 3] size=12 bold=0 lineSpacing=18 align=0 :: 1. 技术可行性分析3
+  [TOC 3] size=12 bold=0 lineSpacing=18 align=0 :: 2. 经济可行性分析3
+  [标题 1] size=14 bold=0 lineSpacing=18 align=1 :: 摘  要
+  [标题 1] size=14 bold=0 lineSpacing=18 align=1 :: 一、绪论
+  [标题 2] size=12 bold=0 lineSpacing=18 align=0 :: （一）项目背景与开发意义
+  [标题 2] size=12 bold=0 lineSpacing=18 align=0 :: （二）国内外研究现状
+  [标题 3] size=12 bold=0 lineSpacing=18 align=0 :: 1. 技术可行性分析
+  [标题 3] size=12 bold=0 lineSpacing=18 align=0 :: 2. 经济可行性分析
+  [正文] size=22 bold=0 lineSpacing=24 align=1 :: 国家开放大学
+  [正文] size=22 bold=0 lineSpacing=24 align=1 :: 学士学位论文
+
+=== DONE (detailed text checks are done by verify_docx.py) ===
