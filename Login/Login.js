@@ -69,7 +69,7 @@
 
         // 模拟请求 → 跳转主页
         setTimeout(() => {
-            window.location.href = 'Main.html';
+            window.location.href = '../index.html';
         }, 800);
     });
 
